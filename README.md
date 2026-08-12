@@ -75,4 +75,4 @@ This project builds a star schema data warehouse for analytics:
 
 # Author
 
-**Tejas Adhikari**  
+**Vineesha Avasarala**  
